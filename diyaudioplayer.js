@@ -2,7 +2,7 @@
 // diyaudioplayer.js                                                        //
 // by Nathan Rosenquist                                                     //
 //                                                                          //
-// Copyright (c) 2025 Nathan Rosenquist                                     //
+// Copyright (c) 2025-2026 Nathan Rosenquist                                //
 //                                                                          //
 // https://nathanrosenquist.com/diyaudioplayer.js/                          //
 //////////////////////////////////////////////////////////////////////////////
@@ -571,7 +571,7 @@ function secondsToDisplayTime(seconds) {
 //                                                                          //
 // Set the display string that represents no time                           //
 //                                                                          //
-// The default is 0:00                                                      //
+// The default is --:--                                                     //
 //                                                                          //
 //////////////////////////////////////////////////////////////////////////////
 
@@ -877,13 +877,11 @@ function uiUpdatePlayPauseButton() {
     if (null != playPauseButtonImg) {
         // the player is playing
         if (playing) {
-            // if we're not sure if the pause symbol is currently displayed
             // show the pause symbol
             playPauseButtonImg.src = uiBaseImageUrl + UI_PAUSE_IMG;
 
         // the player is paused
         } else {
-            // if we're not sure if the play symbol is currently displayed
             // show the play symbol
             playPauseButtonImg.src = uiBaseImageUrl + UI_PLAY_IMG;
         }
