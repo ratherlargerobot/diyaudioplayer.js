@@ -32,10 +32,10 @@ this namespace, and its public functions.
             "url": "/mp3/01.mp3"
         },
         {
-            "url": "/mp3/01.mp3"
+            "url": "/mp3/02.mp3"
         },
         {
-            "url": "/mp3/01.mp3"
+            "url": "/mp3/03.mp3"
         }
     ]
 
